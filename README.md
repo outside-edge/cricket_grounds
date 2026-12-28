@@ -9,6 +9,10 @@ T20I match-results snapshot through 2026-10-25. It is not a census of every cric
 ground. Venue IDs and location labels come from the ground links in those result
 tables. The table includes historical venues and grounds whose matches had no result.
 
+The December 20, 2026 snapshot adds two profiles, Stanley in the Falkland
+Islands and Serrekunda in The Gambia. Their first recorded matches are
+November 15 and December 12, respectively.
+
 ## Join contract
 
 Join a match's `ground_profile_id` to this table and require
@@ -39,7 +43,7 @@ Dhaka preserves the historical Pakistan/Bangladesh distinction and leaves the
 | `valid_until` | ISO date | Exclusive upper bound; `9999-12-31` means no known end |
 | `source` | HTTPS URL | Evidence for the jurisdiction or geographic location |
 | `method` | Category | `legacy_match_link`, `audited_jurisdiction`, or `verified_location` |
-| `reference_match_id` | Positive integer | A match in the initial source snapshot that identifies this ground profile |
+| `reference_match_id` | Positive integer | A match in the recorded source snapshot that identifies this ground profile |
 | `reference_ground` | Nullable string | Full ground name in the linked legacy match, when available |
 
 `legacy_match_link` uses an exact shared match ID to connect the current ground
@@ -49,7 +53,7 @@ assigns the country of the observed location using the cited source; it does not
 assert an exact stadium identity when sources use different ground names.
 Countries are not inferred from participating teams, winners, or match scores.
 
-The initial source receipts are in [provenance.json](provenance.json). Every legacy
+The source receipts are in [provenance.json](provenance.json). Every legacy
 link was checked against its recorded reference match and full ground name. New
 locations were checked using cricket bodies, venue operators, public authorities,
 and published competition records. For example, the Clayton venue is in Panama;

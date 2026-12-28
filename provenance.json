@@ -27,5 +27,20 @@
       "sha256": "69e9e9bb5d470d073c2ad229b6a5dee748a7fbfb52e7feb0eb287179e7680426"
     }
   ],
-  "additional_locations": "Per-row sources in grounds.csv; verified on 2026-11-08."
+  "additional_locations": "Per-row sources for the initial snapshot were verified on 2026-11-08.",
+  "updates": [
+    {
+      "snapshot_cutoff": "2026-12-20",
+      "checked_on": "2026-12-28",
+      "url": "https://github.com/outside-edge/side_order/blob/9eada521aeac9ad75c2e306b2155a3bb2e26a8f1/data/context/matches.csv",
+      "sha256": "64f3baccd410f95ad583305587520358a6af13d7bcdb3d83dbd49b6a38aeabd9",
+      "ground_profile_ids": [
+        1560110,
+        1561970
+      ],
+      "additional_evidence": {
+        "1560110": "https://www.willow.tv/cricket-match-facts/177901/gm-vs-mali-1st-t20i-mali-tour-of-gambia-2026"
+      }
+    }
+  ]
 }
